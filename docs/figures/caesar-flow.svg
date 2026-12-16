@@ -9,21 +9,22 @@
   <rect x="28" y="0" width="777" height="563" fill="#ffffff"/>
   <g fill="none" stroke="#222222" stroke-width="1.8" stroke-linejoin="miter">
   <polyline points="220,50 220,65.5" marker-end="url(#arrow)"/>
-  <polyline points="220,114.5 220,125" marker-end="url(#arrow)"/>
-  <polyline points="360,156 780,156 780,451 740,451" marker-end="url(#arrow)"/>
+  <polyline points="220,114.5 220,133" marker-end="url(#arrow)"/>
+  <polyline points="360,164 780,164 780,402 613,402 613,424" marker-end="url(#arrow)"/>
   <polyline points="587,478 587,509" marker-end="url(#arrow)"/>
-  <polyline points="220,187 220,219" marker-end="url(#arrow)"/>
+  <polyline points="220,195 220,219" marker-end="url(#arrow)"/>
   <polyline points="220,281 220,300.5" marker-end="url(#arrow)"/>
   <polyline points="360,250 600,250 600,300.5" marker-end="url(#arrow)"/>
   <polyline points="220,349.5 220,385.5" marker-end="url(#arrow)"/>
-  <polyline points="600,349.5 600,410 350,410" marker-end="url(#arrow)"/>
-  <polyline points="220,434.5 220,480 46,480 46,156 80,156" marker-end="url(#arrow)"/>
-
+  <polyline points="600,349.5 600,366 220,366 220,385.5" marker-end="url(#arrow)"/>
+  <polyline points="220,434.5 220,480 46,480 46,119 220,119 220,133" marker-end="url(#arrow)"/>
+  <circle cx="220" cy="119" r="2.8" fill="#222222" stroke="none"/>
+  <circle cx="220" cy="366" r="2.8" fill="#222222" stroke="none"/>
   </g>
   <g fill="#ffffff" stroke="#222222" stroke-width="1.8">
   <rect x="145" y="8" width="150" height="42" rx="21"/>
   <rect x="90" y="65.5" width="260" height="49"/>
-  <polygon points="220,125 360,156 220,187 80,156"/>
+  <polygon points="220,133 360,164 220,195 80,164"/>
   <polygon points="473,424 753,424 727,478 447,478"/>
   <rect x="512" y="509" width="150" height="42" rx="21"/>
   <polygon points="220,219 360,250 220,281 80,250"/>
@@ -35,7 +36,7 @@
   <text x="220" y="36">Начало</text>
   <text x="220" y="86">Выбрать алфавит</text>
   <text x="220" y="108">и направление сдвига</text>
-  <text x="220" y="163" font-size="19">Есть ещё символы?</text>
+  <text x="220" y="171" font-size="19">Есть ещё символы?</text>
   <text x="600" y="447">Вернуть</text>
   <text x="600" y="469">обработанный текст</text>
   <text x="587" y="537">Конец</text>
@@ -48,8 +49,8 @@
   <text x="220" y="428">символу</text>
   </g>
   <g fill="#181818" font-family="Arial, sans-serif" font-size="17">
-  <text x="394" y="147">Нет</text>
-  <text x="232" y="209">Да</text>
+  <text x="394" y="155">Нет</text>
+  <text x="240" y="212">Да</text>
   <text x="232" y="295">Да</text>
   <text x="394" y="241">Нет</text>
   </g>

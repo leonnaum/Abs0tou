@@ -10,34 +10,35 @@
   <g fill="none" stroke="#222222" stroke-width="1.8" stroke-linejoin="miter">
   <polyline points="260,50 260,63" marker-end="url(#arrow)"/>
   <polyline points="234,117 234,131" marker-end="url(#arrow)"/>
-  <polyline points="374,162 460,162" marker-end="url(#arrow)"/>
-  <polyline points="740,162 780,162 780,695 283,695" marker-end="url(#arrow)"/>
+  <polyline points="374,162 613,162 613,185" marker-end="url(#arrow)"/>
+  <polyline points="740,212 780,212 780,650 208,650 208,674" marker-end="url(#arrow)"/>
   <polyline points="234,193 234,211.5" marker-end="url(#arrow)"/>
   <polyline points="234,260.5 234,279" marker-end="url(#arrow)"/>
-  <polyline points="374,310 460,310" marker-end="url(#arrow)"/>
-  <polyline points="740,310 780,310 780,695 283,695" marker-end="url(#arrow)"/>
+  <polyline points="374,310 613,310 613,333" marker-end="url(#arrow)"/>
+  <polyline points="740,360 780,360 780,650 208,650 208,674" marker-end="url(#arrow)"/>
   <polyline points="234,341 234,359.5" marker-end="url(#arrow)"/>
   <polyline points="234,408.5 234,427.5" marker-end="url(#arrow)"/>
   <polyline points="234,476.5 234,495" marker-end="url(#arrow)"/>
-  <polyline points="374,526 460,526" marker-end="url(#arrow)"/>
-  <polyline points="740,526 780,526 780,695 283,695" marker-end="url(#arrow)"/>
+  <polyline points="374,526 613,526 613,549" marker-end="url(#arrow)"/>
+  <polyline points="740,576 780,576 780,650 208,650 208,674" marker-end="url(#arrow)"/>
   <polyline points="234,557 234,575" marker-end="url(#arrow)"/>
   <polyline points="208,629 208,674" marker-end="url(#arrow)"/>
-  <circle cx="780" cy="310" r="2.8" fill="#222222" stroke="none"/>
-  <circle cx="780" cy="526" r="2.8" fill="#222222" stroke="none"/>
+  <circle cx="780" cy="360" r="2.8" fill="#222222" stroke="none"/>
+  <circle cx="780" cy="576" r="2.8" fill="#222222" stroke="none"/>
+  <circle cx="208" cy="650" r="2.8" fill="#222222" stroke="none"/>
   </g>
   <g fill="#ffffff" stroke="#222222" stroke-width="1.8">
   <rect x="185" y="8" width="150" height="42" rx="21"/>
   <polygon points="120,63 400,63 374,117 94,117"/>
   <polygon points="234,131 374,162 234,193 94,162"/>
-  <polygon points="473,135 753,135 727,189 447,189"/>
+  <polygon points="473,185 753,185 727,239 447,239"/>
   <rect x="104" y="211.5" width="260" height="49"/>
   <polygon points="234,279 374,310 234,341 94,310"/>
-  <polygon points="473,283 753,283 727,337 447,337"/>
+  <polygon points="473,333 753,333 727,387 447,387"/>
   <rect x="104" y="359.5" width="260" height="49"/>
   <rect x="104" y="427.5" width="260" height="49"/>
   <polygon points="234,495 374,526 234,557 94,526"/>
-  <polygon points="473,499 753,499 727,553 447,553"/>
+  <polygon points="473,549 753,549 727,603 447,603"/>
   <polygon points="94,575 374,575 348,629 68,629"/>
   <rect x="133" y="674" width="150" height="42" rx="21"/>
   </g>
@@ -45,19 +46,19 @@
   <text x="260" y="36">Начало</text>
   <text x="247" y="97">Получить POST-запрос</text>
   <text x="234" y="169" font-size="19">Токен действителен?</text>
-  <text x="600" y="169">Ответ 401</text>
+  <text x="600" y="219">Ответ 401</text>
   <text x="234" y="232">Разобрать JSON</text>
   <text x="234" y="254">и проверить поля</text>
   <text x="234" y="317" font-size="19">Есть ошибка?</text>
-  <text x="600" y="306">Записать в журнал</text>
-  <text x="600" y="328">Ответ 400 с причиной</text>
+  <text x="600" y="356">Записать в журнал</text>
+  <text x="600" y="378">Ответ 400 с причиной</text>
   <text x="234" y="380">Зашифровать текст</text>
   <text x="234" y="402">или расшифровать его</text>
   <text x="234" y="448">Записать данные</text>
   <text x="234" y="470">об операции в SQLite</text>
   <text x="234" y="533" font-size="19">Запись удалась?</text>
-  <text x="600" y="522">Ответ 500</text>
-  <text x="600" y="544">DB write failed</text>
+  <text x="600" y="572">Ответ 500</text>
+  <text x="600" y="594">DB write failed</text>
   <text x="221" y="609">Ответ 200 с результатом</text>
   <text x="208" y="702">Конец</text>
   </g>
