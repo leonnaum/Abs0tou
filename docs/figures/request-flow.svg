@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="745" height="728" viewBox="60 0 745 728" role="img" aria-labelledby="title description">
+  <title id="title">Обработка запроса сервером</title>
+  <desc id="description">При недействительном токене сервер возвращает 401, при ошибке ввода — 400. Корректный запрос передаётся шифру, затем сервер записывает данные об операции. При ошибке записи он возвращает 500, при успехе — 200 и результат.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" viewBox="0 0 10 10">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#222222"/>
+    </marker>
+  </defs>
+  <rect x="60" y="0" width="745" height="728" fill="#ffffff"/>
+  <g fill="none" stroke="#222222" stroke-width="1.8" stroke-linejoin="miter">
+  <polyline points="260,50 260,63" marker-end="url(#arrow)"/>
+  <polyline points="234,117 234,131" marker-end="url(#arrow)"/>
+  <polyline points="374,162 460,162" marker-end="url(#arrow)"/>
+  <polyline points="740,162 780,162 780,695 283,695" marker-end="url(#arrow)"/>
+  <polyline points="234,193 234,211.5" marker-end="url(#arrow)"/>
+  <polyline points="234,260.5 234,279" marker-end="url(#arrow)"/>
+  <polyline points="374,310 460,310" marker-end="url(#arrow)"/>
+  <polyline points="740,310 780,310 780,695 283,695" marker-end="url(#arrow)"/>
+  <polyline points="234,341 234,359.5" marker-end="url(#arrow)"/>
+  <polyline points="234,408.5 234,427.5" marker-end="url(#arrow)"/>
+  <polyline points="234,476.5 234,495" marker-end="url(#arrow)"/>
+  <polyline points="374,526 460,526" marker-end="url(#arrow)"/>
+  <polyline points="740,526 780,526 780,695 283,695" marker-end="url(#arrow)"/>
+  <polyline points="234,557 234,575" marker-end="url(#arrow)"/>
+  <polyline points="208,629 208,674" marker-end="url(#arrow)"/>
+  <circle cx="780" cy="310" r="2.8" fill="#222222" stroke="none"/>
+  <circle cx="780" cy="526" r="2.8" fill="#222222" stroke="none"/>
+  </g>
+  <g fill="#ffffff" stroke="#222222" stroke-width="1.8">
+  <rect x="185" y="8" width="150" height="42" rx="21"/>
+  <polygon points="120,63 400,63 374,117 94,117"/>
+  <polygon points="234,131 374,162 234,193 94,162"/>
+  <polygon points="473,135 753,135 727,189 447,189"/>
+  <rect x="104" y="211.5" width="260" height="49"/>
+  <polygon points="234,279 374,310 234,341 94,310"/>
+  <polygon points="473,283 753,283 727,337 447,337"/>
+  <rect x="104" y="359.5" width="260" height="49"/>
+  <rect x="104" y="427.5" width="260" height="49"/>
+  <polygon points="234,495 374,526 234,557 94,526"/>
+  <polygon points="473,499 753,499 727,553 447,553"/>
+  <polygon points="94,575 374,575 348,629 68,629"/>
+  <rect x="133" y="674" width="150" height="42" rx="21"/>
+  </g>
+  <g fill="#181818" font-family="Arial, sans-serif" font-size="21" text-anchor="middle">
+  <text x="260" y="36">Начало</text>
+  <text x="247" y="97">Получить POST-запрос</text>
+  <text x="234" y="169" font-size="19">Токен действителен?</text>
+  <text x="600" y="169">Ответ 401</text>
+  <text x="234" y="232">Разобрать JSON</text>
+  <text x="234" y="254">и проверить поля</text>
+  <text x="234" y="317" font-size="19">Есть ошибка?</text>
+  <text x="600" y="306">Записать в журнал</text>
+  <text x="600" y="328">Ответ 400 с причиной</text>
+  <text x="234" y="380">Зашифровать текст</text>
+  <text x="234" y="402">или расшифровать его</text>
+  <text x="234" y="448">Записать данные</text>
+  <text x="234" y="470">об операции в SQLite</text>
+  <text x="234" y="533" font-size="19">Запись удалась?</text>
+  <text x="600" y="522">Ответ 500</text>
+  <text x="600" y="544">DB write failed</text>
+  <text x="221" y="609">Ответ 200 с результатом</text>
+  <text x="208" y="702">Конец</text>
+  </g>
+  <g fill="#181818" font-family="Arial, sans-serif" font-size="17">
+  <text x="404" y="153">Нет</text>
+  <text x="270" y="205">Да</text>
+  <text x="404" y="301">Да</text>
+  <text x="270" y="353">Нет</text>
+  <text x="404" y="517">Нет</text>
+  <text x="270" y="570">Да</text>
+  </g>
+</svg>

@@ -18,6 +18,7 @@
 #include "../database.hpp"
 #include "../json.hpp"
 #include "../crypto.hpp"
+#include "../modules/individual/variant_mine.hpp"
 #include "auth.hpp"
 
 namespace Public {
@@ -102,6 +103,13 @@ namespace Public {
             for (auto& [k, c] : freq) if (c > maxf) { maxf = c; mode = k; }
             string h = hash_password("test");
 
+            TaskVariant::Input caesar_input;
+            caesar_input.algorithm = "caesar";
+            caesar_input.alphabet = "latin";
+            caesar_input.operation = "encrypt";
+            caesar_input.text = "ABC";
+            caesar_input.shift = 3;
+
             vector<pair<string,bool>> tests = {
                 {"DB handle active",             db != nullptr},
                 {"Users table accessible",       !db_row("SELECT 1 FROM users LIMIT 1;").empty()},
@@ -123,8 +131,11 @@ namespace Public {
                 {"Auth: user non-empty",         !name.empty()},
                 {"Config: TTL > 0",              TOKEN_TTL_SECONDS > 0},
                 {"Config: MAX_HISTORY > 0",      MAX_HISTORY_LIMIT > 0},
+                {"Caesar: ABC + 3 = DEF",        TaskVariant::validate(caesar_input).empty()
+                                                  && TaskVariant::calculate(caesar_input).result == "DEF"},
             };
 
+            const auto total = static_cast<long long>(tests.size());
             int passed = 0;
             JArr cases;
             for (size_t i = 0; i < tests.size(); ++i) {
@@ -137,10 +148,10 @@ namespace Public {
             }
 
             JObj rep;
-            rep.str("status", passed == 20 ? "success" : "failed");
-            rep.int_("total_tests", 20);
+            rep.str("status", passed == total ? "success" : "failed");
+            rep.int_("total_tests", total);
             rep.int_("passed", passed);
-            rep.int_("failed", 20 - passed);
+            rep.int_("failed", total - passed);
             rep.raw("test_cases", cases.str());
             res.set_content(rep.str(), "application/json");
         });
